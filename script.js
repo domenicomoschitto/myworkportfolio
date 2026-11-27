@@ -56,3 +56,23 @@ if (capabilityWorkflow && !reducedMotion.matches) {
     }
   });
 }
+
+// Keep image links usable without JavaScript while enhancing them with a native modal.
+const imageViewer = document.querySelector('.image-viewer');
+if (imageViewer && typeof imageViewer.showModal === 'function') {
+  const viewerImage = imageViewer.querySelector('img');
+  const viewerTitle = imageViewer.querySelector('#image-viewer-title');
+  document.querySelectorAll('.product-screenshot > a, .additional-project-image > a').forEach(link => {
+    link.addEventListener('click', event => {
+      if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      const image = link.querySelector('img');
+      viewerImage.src = link.href;
+      viewerImage.alt = image.alt;
+      viewerTitle.textContent = link.closest('article').querySelector('h3').innerText.replace(/\s+/g, ' ').trim();
+      imageViewer.showModal();
+    });
+  });
+  imageViewer.querySelector('.image-viewer-close').addEventListener('click', () => imageViewer.close());
+  imageViewer.addEventListener('click', event => { if (event.target === imageViewer) imageViewer.close(); });
+}

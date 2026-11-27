@@ -32,7 +32,7 @@ The four capability stages form a horizontal connected workflow on desktop and a
 
 ## Project sequence
 
-Primary: Loopy → SEO Content Engine → Data Pipeline and Reporting. The additional-project disclosure contains AI Voice Receptionist 360°, Clients Hunter, FinDesk, and Remark Builder, in that order. Capability links to Remark Builder open the disclosure before navigating to it. Descriptions and technical details follow `input/Automations recap.md`; Remark Builder follows the CV and the user’s web-app correction. Its removed project link and technical-notes accordion remain removed. Loopy uses a labeled conceptual illustration; the other new project previews use the supplied application images. The footer retains the previously supplied loopgram.app destination under the updated Loopy name. All six product screenshots link to their original full-size image in a new tab and include a visible viewing caption.
+Primary: Loopy → SEO Content Engine → Data Pipeline and Reporting. The additional-project disclosure contains AI Voice Receptionist 360°, Clients Hunter, FinDesk, and Remark Builder, in that order. Capability links to Remark Builder open the disclosure before navigating to it. Descriptions and technical details follow `input/Automations recap.md`; Remark Builder follows the CV and the user’s web-app correction. Its removed project link and technical-notes accordion remain removed. Loopy uses a labeled conceptual illustration; the other new project previews use the supplied application images. The footer retains the previously supplied loopgram.app destination under the updated Loopy name. All six product screenshots open in a keyboard-accessible image overlay, with direct image links available when JavaScript is disabled.
 
 ## Deployment
 
