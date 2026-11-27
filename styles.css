@@ -346,7 +346,7 @@ footer{gap:20px}footer .footer-name{max-width:160px}
 .portrait-heading{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-top:22px}.portrait-heading h2{margin:0;font-size:46px}.portrait-heading .background-portrait{width:104px;flex-shrink:0;margin:0;filter:saturate(.55);transition:filter .18s ease-out}.portrait-heading .background-portrait:hover{filter:saturate(1)}@media(max-width:1100px){.portrait-heading h2{font-size:38px}.portrait-heading .background-portrait{width:88px}}@media(max-width:380px){.portrait-heading h2{font-size:34px}.portrait-heading .background-portrait{width:76px}}
 @media(prefers-reduced-motion:reduce){.portrait-heading .background-portrait{transition:none}}
 
-/* One full-width group for the four background disclosures. */
+/* One full-width group for the background disclosures. */
 .background-accordions{width:100%;min-width:0;margin-top:24px}
 .background-accordions>.background-details{width:100%;margin-top:0}
 .background-accordions>.background-details:last-child{border-bottom:1px solid var(--line)}
