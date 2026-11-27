@@ -341,3 +341,7 @@ footer{gap:20px}footer .footer-name{max-width:160px}
 .more-builds-content>#project-workflow .workflow-visual{margin-top:0}
 
 .background-portrait{display:block;width:160px;max-width:100%;height:auto;margin-top:26px;border:1px solid var(--line);border-radius:3px}
+
+/* Selected portrait treatment: beside the background heading. */
+.portrait-heading{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-top:22px}.portrait-heading h2{margin:0;font-size:46px}.portrait-heading .background-portrait{width:104px;flex-shrink:0;margin:0;filter:saturate(.55);transition:filter .18s ease-out}.portrait-heading .background-portrait:hover{filter:saturate(1)}@media(max-width:1100px){.portrait-heading h2{font-size:38px}.portrait-heading .background-portrait{width:88px}}@media(max-width:380px){.portrait-heading h2{font-size:34px}.portrait-heading .background-portrait{width:76px}}
+@media(prefers-reduced-motion:reduce){.portrait-heading .background-portrait{transition:none}}
