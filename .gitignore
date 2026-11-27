@@ -1,0 +1,16 @@
+
+# Local API credentials
+.env
+.env.*
+!.env.example
+
+# Local files and generated output
+.DS_Store
+node_modules/
+dist/
+.vercel/
+input/
+output/
+tmp/
+recruiter-fit/
+recruiter-fit.html

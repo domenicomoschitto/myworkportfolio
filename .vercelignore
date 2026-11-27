@@ -1,0 +1,11 @@
+.env
+.env.*
+.DS_Store
+.git
+node_modules
+dist
+input
+output
+tmp
+recruiter-fit
+recruiter-fit.html
