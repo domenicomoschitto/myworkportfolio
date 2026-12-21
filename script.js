@@ -76,3 +76,82 @@ if (imageViewer && typeof imageViewer.showModal === 'function') {
   imageViewer.querySelector('.image-viewer-close').addEventListener('click', () => imageViewer.close());
   imageViewer.addEventListener('click', event => { if (event.target === imageViewer) imageViewer.close(); });
 }
+
+const remarkDemo = document.querySelector('.remark-demo-grid');
+
+if (remarkDemo) {
+  const steps = [...document.querySelectorAll('.remark-flow li')];
+  const checkButton = remarkDemo.querySelector('[data-remark-check]');
+  const checkStatus = remarkDemo.querySelector('[data-remark-check-status]');
+  const composeButton = remarkDemo.querySelector('[data-remark-compose]');
+  const draft = remarkDemo.querySelector('[data-remark-draft]');
+  const decision = remarkDemo.querySelector('#remark-decision');
+  const recordButton = remarkDemo.querySelector('[type="submit"]');
+  const decisionStatus = remarkDemo.querySelector('[data-remark-decision-status]');
+  const requiredChecks = [
+    'Activity history reviewed',
+    'Previous notes reviewed',
+    'Applicable procedure reviewed',
+  ];
+
+  function showStep(current) {
+    steps.forEach((step, index) => {
+      if (index === current) step.setAttribute('aria-current', 'step');
+      else step.removeAttribute('aria-current');
+      step.toggleAttribute('data-complete', index < current);
+    });
+  }
+
+  function resetResult() {
+    composeButton.disabled = true;
+    draft.textContent = 'The draft appears after the review check passes.';
+    decision.value = '';
+    decision.disabled = true;
+    recordButton.disabled = true;
+    decisionStatus.textContent = '';
+  }
+
+  remarkDemo.querySelectorAll('fieldset').forEach(fieldset => { fieldset.disabled = false; });
+  checkButton.disabled = false;
+
+  remarkDemo.addEventListener('change', event => {
+    if (event.target === decision) {
+      recordButton.disabled = !decision.value;
+      decisionStatus.textContent = '';
+      showStep(3);
+      return;
+    }
+    resetResult();
+    checkStatus.textContent = 'Findings updated. Run the checker to continue.';
+    showStep(0);
+  });
+
+  checkButton.addEventListener('click', () => {
+    resetResult();
+    const findings = [...new FormData(remarkDemo).values()];
+    const missing = requiredChecks.filter(check => !findings.includes(check));
+    if (missing.length) {
+      checkStatus.textContent = 'Review incomplete. Check: ' + missing.join(', ') + '.';
+      showStep(1);
+      return;
+    }
+    checkStatus.textContent = 'Review check passed. You can compose a sample remark.';
+    composeButton.disabled = false;
+    showStep(2);
+  });
+
+  composeButton.addEventListener('click', () => {
+    const findings = [...new FormData(remarkDemo).values()];
+    draft.textContent = 'Account review completed using the applicable procedure. Recorded findings: ' + findings.join('; ') + '.';
+    decision.disabled = false;
+    showStep(3);
+  });
+
+  remarkDemo.addEventListener('submit', event => {
+    event.preventDefault();
+    if (decision.disabled || !decision.value) return;
+    decisionStatus.textContent = 'Sample decision recorded: ' + decision.value + '.';
+    recordButton.disabled = true;
+    showStep(steps.length);
+  });
+}
