@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Role fit — Domenico Moschitto</title>
+  <link rel="stylesheet" href="recruiter-fit/fit.css">
+  <script src="activity.js?v=1" defer></script>
+  <script src="recruiter-fit/client.js" defer></script>
+</head>
+<body>
+  <main>
+    <a class="back-link" href="/">← Back to portfolio</a>
+    <p class="eyebrow">RECRUITER FIT</p>
+    <h1>See how my experience connects to your role</h1>
+    <p>Paste a job description to explore relevant work by <strong>Domenico Moschitto</strong>, areas to clarify, and questions for an interview.</p>
+    <p>The brief uses my author-supplied CV and project descriptions. Each match includes its source evidence.</p>
+    <p id="setup" hidden></p>
+    <noscript><p>Enable JavaScript to generate a brief.</p></noscript>
+    <form id="fit-form">
+      <label for="job-description">Job description</label>
+      <p id="job-help">Include responsibilities and required skills. Between 80 and 12,000 characters.</p>
+      <textarea id="job-description" name="jobDescription" rows="12" minlength="80" maxlength="12000" required aria-describedby="job-help privacy"></textarea>
+      <p id="privacy">Your description is sent to Anthropic to generate the brief. This site does not save descriptions or results. Paste only information you can share with the AI service.</p>
+      <div class="example-controls"><button type="button" id="example">Try an example</button></div>
+      <button type="submit" id="generate">Generate fit brief</button>
+      <button type="button" id="clear">Clear</button>
+    </form>
+    <p id="status" role="status" aria-live="polite"></p>
+    <p id="error" role="alert"></p>
+    <section id="result" aria-labelledby="brief-heading" hidden>
+      <h2 id="brief-heading" tabindex="-1">Your role discussion brief</h2>
+      <p id="summary"></p>
+      <h3>Relevant matches</h3>
+      <div id="matches"></div>
+      <h3>Areas to clarify</h3>
+      <div id="gaps"></div>
+      <h3>Interview questions</h3>
+      <ol id="questions"></ol>
+      <button type="button" id="copy">Copy brief</button>
+      <p>AI-generated comparison of self-reported professional experience. Check the cited evidence and discuss uncertainties directly with me.</p>
+    </section>
+  <p>Anonymous page views and fit-tool activity are recorded. No cookies or visitor profiles.</p></main>
+</body>
+</html>

@@ -304,7 +304,7 @@ footer{gap:20px}footer .footer-name{max-width:160px}
 @media print{.more-builds{margin-bottom:20px}.additional-project{break-inside:avoid}.project-seo>.product-screenshot{display:none}.project-seo>.split-copy{grid-column:auto;grid-row:auto}}
 
 /* Hero: the SEO Content Engine's search-to-publication workflow. */
-.seo-system .diagram-topline{margin-bottom:20px}
+.seo-system .diagram-topline{margin-bottom:20px}.seo-system .diagram-topline>span:first-child{font-size:16px;font-weight:600}
 .seo-flow{min-width:0}
 .seo-sources{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .seo-sources>div{padding:12px 8px;text-align:center;border:1px solid #c6d2e4;background:#fff;min-width:0}
@@ -340,8 +340,7 @@ footer{gap:20px}footer .footer-name{max-width:160px}
 .background-portrait{display:block;width:160px;max-width:100%;height:auto;margin-top:26px;border:1px solid var(--line);border-radius:3px}
 
 /* Selected portrait treatment: beside the background heading. */
-.portrait-heading{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-top:22px}.portrait-heading h2{margin:0;font-size:46px}.portrait-heading .background-portrait{width:104px;flex-shrink:0;margin:0;filter:saturate(.55);transition:filter .18s ease-out}.portrait-heading .background-portrait:hover{filter:saturate(1)}@media(max-width:1100px){.portrait-heading h2{font-size:38px}.portrait-heading .background-portrait{width:88px}}@media(max-width:380px){.portrait-heading h2{font-size:34px}.portrait-heading .background-portrait{width:76px}}
-@media(prefers-reduced-motion:reduce){.portrait-heading .background-portrait{transition:none}}
+.portrait-heading{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-top:22px}.portrait-heading h2{margin:0;font-size:46px}.portrait-heading .background-portrait{width:104px;flex-shrink:0;margin:0}@media(max-width:1100px){.portrait-heading h2{font-size:38px}.portrait-heading .background-portrait{width:88px}}@media(max-width:380px){.portrait-heading h2{font-size:34px}.portrait-heading .background-portrait{width:76px}}
 
 /* One full-width group for the background disclosures. */
 .background-accordions{width:100%;min-width:0;margin-top:24px}
@@ -359,6 +358,27 @@ footer{gap:20px}footer .footer-name{max-width:160px}
 .image-viewer-content{display:flex;align-items:center;justify-content:center;padding:18px;background:#edf2f8}
 .image-viewer-content img{display:block;max-width:100%;max-height:calc(100dvh - 150px);width:auto;height:auto;object-fit:contain}
 @media(max-width:760px){.image-viewer{width:calc(100% - 24px);max-height:calc(100% - 24px)}.image-viewer-header{padding:10px 12px}.image-viewer-content{padding:10px}.image-viewer-content img{max-height:calc(100dvh - 120px)}}
+
+.certification-entry{display:flex;align-items:center;gap:14px}
+.certification-logos{display:flex;align-items:center;justify-content:center;gap:12px;flex:0 0 64px}
+.certification-logos img{display:block;width:24px;height:24px;object-fit:contain}
+.certification-logos .made-you-logo{width:64px;height:40px}
+
+/* Recruiter-fit invitation before the capability workflow. */
+.recruiter-panel{display:grid;grid-template-columns:1.1fr 1fr;gap:72px;background:var(--accent);color:#fff;padding:48px;margin-top:24px;margin-bottom:64px}
+.recruiter-panel h2{font-size:clamp(38px,4.5vw,62px);line-height:1.05;margin-top:20px;color:#fff}
+.recruiter-panel-copy>p:not(.eyebrow){max-width:440px;font-size:15px;line-height:1.7;margin-top:22px;color:#fff}
+.recruiter-panel-button{display:inline-flex;align-items:center;justify-content:space-between;gap:24px;padding:14px 18px;margin-top:28px;background:#fff;color:#173871;font-size:14px;font-weight:600}
+.recruiter-panel-button:hover{background:#edf2f8}.recruiter-panel-button:focus-visible{outline-color:#fff}
+.recruiter-panel-button span{font-size:21px;line-height:1}.recruiter-panel-details{align-self:center;min-width:0}.recruiter-panel-label{font-size:11px;font-weight:600}
+.recruiter-panel-details ol{list-style:none;margin:18px 0 0;padding:0}.recruiter-panel-details li{display:flex;gap:18px;border-top:1px solid #ffffff66;padding:19px 0}.recruiter-panel-details li>span{font:12px/1.6 var(--mono);font-variant-numeric:tabular-nums;padding-top:2px}.recruiter-panel h3{font-size:17px;font-weight:600;line-height:1.4}.recruiter-panel-details li p{font-size:13px;line-height:1.65;margin-top:5px}.recruiter-panel-note{font-size:11px;line-height:1.6;border-top:1px solid #ffffff66;padding-top:16px}
+@media(max-width:760px){.recruiter-panel{grid-template-columns:1fr;gap:32px;padding:28px;margin-bottom:40px}.recruiter-panel-copy>p:not(.eyebrow){max-width:none}.recruiter-panel-button{max-width:100%;gap:16px}}
+@media print{.recruiter-panel{display:none}}
+
+/* Inline job listing and native modal brief. */
+.recruiter-panel{align-items:start}.recruiter-panel-copy .recruiter-panel-note{max-width:380px;margin-top:28px;padding-top:20px}.fit-arrow{display:inline-block;font-family:var(--sans);font-size:.8em}.recruiter-panel-form{min-width:0}.recruiter-panel-form label{font-size:15px;font-weight:600}.recruiter-panel-form #job-help{font-size:11px;margin:7px 0 12px}.recruiter-panel-form textarea{display:block;width:100%;min-height:200px;resize:vertical;border:1px solid #fff;background:#fff;color:var(--ink);padding:16px;font:14px/1.65 var(--sans);border-radius:0}.recruiter-panel-form textarea::placeholder{color:var(--muted)}.recruiter-panel-form #privacy{font-size:11px;line-height:1.6;margin-top:10px}.fit-actions{display:flex;gap:12px;margin-top:20px}.fit-actions button{padding:12px 24px;font-size:14px;font-weight:600;cursor:pointer;border:1px solid #fff;background:#fff;color:#173871}.fit-actions #clear{background:transparent;color:#fff}.fit-actions button:disabled{opacity:.6;cursor:wait}.recruiter-panel-form :focus-visible{outline-color:#fff}.recruiter-panel-form textarea:focus-visible{outline-color:var(--ink);outline-offset:3px}.recruiter-panel-form #status,.recruiter-panel-form #error,.recruiter-panel-form #setup{font-size:13px;margin-top:12px}.recruiter-panel-form #error:not(:empty){padding:12px;background:#fff;color:#9c2020}
+.fit-dialog{width:min(900px,calc(100% - 32px));max-height:calc(100dvh - 48px);margin:auto;border:1px solid var(--line);padding:32px;background:var(--paper);color:var(--ink);overscroll-behavior:contain}.fit-dialog::backdrop{background:#101b32b8}.fit-dialog-header{display:flex;align-items:start;justify-content:space-between;gap:20px;padding-bottom:24px;border-bottom:1px solid var(--line);margin-bottom:24px}.fit-dialog-header .eyebrow{color:var(--muted);font-size:10px}.fit-dialog-header h2{font-size:32px;line-height:1.15;margin-top:12px}.fit-dialog-header button{flex-shrink:0;width:40px;height:40px;border:1px solid var(--line);background:transparent;color:var(--ink);font-size:28px;line-height:1;cursor:pointer}.fit-dialog .fit-section-label{font-size:11px;font-weight:600;color:var(--accent);margin-bottom:12px}.fit-overview{font-size:17px;line-height:1.75;max-width:720px}.fit-brief-section{margin-top:30px}.fit-brief-section>h3{display:flex;align-items:baseline;gap:14px;font-size:20px;font-weight:600;padding-bottom:14px;border-bottom:1px solid var(--line)}.fit-brief-section>h3 span{font:11px var(--mono);color:var(--accent)}.fit-brief-section article{padding:20px;background:#edf2f8;margin-top:14px;border-left:3px solid #a6bce9}.fit-brief-section h4{font-size:15px;line-height:1.6;margin-bottom:9px}.fit-brief-section p{font-size:14px;line-height:1.75}.fit-brief-section article>p+p{margin-top:12px}.fit-brief-section a{color:var(--accent);text-decoration:underline;text-underline-offset:3px;font-size:12px}.fit-brief-section details{margin-top:12px;border-top:1px solid var(--line)}.fit-brief-section summary{font-size:12px;padding:12px 0}.fit-brief-section pre{font:12px/1.8 var(--sans);white-space:pre-wrap;overflow-wrap:anywhere;margin:0;padding-bottom:12px}.fit-brief-section ol{margin:0;padding:8px 0 0 24px}.fit-brief-section li{padding:12px 0 12px 8px;font-size:15px;line-height:1.7}.fit-brief-section li::marker{color:var(--accent);font-weight:600}.fit-disclaimer{font-size:11px;color:var(--muted);border-top:1px solid var(--line);margin-top:24px;padding-top:18px}body:has(.fit-dialog[open]){overflow:hidden}[hidden]{display:none!important}
+@media(max-width:760px){.fit-arrow{transform:rotate(90deg)}.fit-dialog{padding:20px;max-height:calc(100dvh - 24px)}.fit-dialog-header h2{font-size:26px}.fit-overview{font-size:15px}.fit-brief-section article{padding:16px}}
 
 /* Remark Builder portfolio preview */
 .remark-project .project-title { margin-bottom: 24px; }
