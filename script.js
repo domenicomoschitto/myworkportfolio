@@ -76,3 +76,18 @@ if (imageViewer && typeof imageViewer.showModal === 'function') {
   imageViewer.querySelector('.image-viewer-close').addEventListener('click', () => imageViewer.close());
   imageViewer.addEventListener('click', event => { if (event.target === imageViewer) imageViewer.close(); });
 }
+
+// Assemble the fictional remark from the selected findings in display order.
+const remarkPreview = document.querySelector('.remark-preview');
+if (remarkPreview) {
+  const findings = remarkPreview.querySelector('.rb-findings');
+  const finalRemark = remarkPreview.querySelector('#rb-final-remark');
+
+  const updateRemark = () => {
+    const selections = findings.querySelectorAll('input:checked');
+    finalRemark.value = Array.from(selections, input => input.value).join(' ');
+  };
+
+  findings.addEventListener('change', updateRemark);
+  window.addEventListener('pageshow', updateRemark);
+}

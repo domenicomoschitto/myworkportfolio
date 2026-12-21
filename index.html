@@ -95,86 +95,104 @@
                     <p>Example selections</p>
                   </header>
                   <div class="rb-finding-grid">
-                    <div class="rb-finding">
-                      <h6>Age</h6>
-                      <ul class="rb-options" role="list">
-                        <li>Young</li>
-                        <li class="rb-selected"><span class="rb-sr-only">Selected: </span>Non-young</li>
-                      </ul>
-                    </div>
-                    <div class="rb-finding">
-                      <h6>Responsible gaming history</h6>
-                      <ul class="rb-options" role="list">
-                        <li class="rb-selected"><span class="rb-sr-only">Selected: </span>Clean</li>
-                        <li>Bad contacts</li>
-                        <li>Threats identified</li>
-                      </ul>
-                    </div>
-                    <div class="rb-finding">
-                      <h6>Recent spending</h6>
-                      <ul class="rb-options" role="list">
-                        <li>Increasing</li>
-                        <li class="rb-selected"><span class="rb-sr-only">Selected: </span>In line</li>
-                        <li>Decreasing</li>
-                        <li>Inactive</li>
-                      </ul>
-                    </div>
-                    <div class="rb-finding">
-                      <h6>Recent gaming patterns</h6>
-                      <ul class="rb-options" role="list">
-                        <li class="rb-selected"><span class="rb-sr-only">Selected: </span>Frequent activity</li>
-                        <li>Daily deposits</li>
-                      </ul>
-                    </div>
+                    <fieldset class="rb-finding">
+                      <legend>Age</legend>
+                      <div class="rb-options">
+                        <label>
+                          <input type="radio" name="rb-age" value="The account holder is in the young age group.">
+                          <span>Young</span>
+                        </label>
+                        <label>
+                          <input type="radio" name="rb-age" value="The account holder is outside the young age group." checked>
+                          <span>Non-young</span>
+                        </label>
+                      </div>
+                    </fieldset>
+                    <fieldset class="rb-finding">
+                      <legend>Responsible gaming history</legend>
+                      <div class="rb-options">
+                        <label>
+                          <input type="radio" name="rb-history" value="No prior responsible gaming concerns were selected." checked>
+                          <span>Clean</span>
+                        </label>
+                        <label>
+                          <input type="radio" name="rb-history" value="Prior concerning contacts were noted.">
+                          <span>Bad contacts</span>
+                        </label>
+                        <label>
+                          <input type="radio" name="rb-history" value="Threats were identified in the account history.">
+                          <span>Threats identified</span>
+                        </label>
+                      </div>
+                    </fieldset>
+                    <fieldset class="rb-finding">
+                      <legend>Recent spending</legend>
+                      <div class="rb-options">
+                        <label>
+                          <input type="radio" name="rb-spending" value="Recent spending increased.">
+                          <span>Increasing</span>
+                        </label>
+                        <label>
+                          <input type="radio" name="rb-spending" value="Recent spending was in line." checked>
+                          <span>In line</span>
+                        </label>
+                        <label>
+                          <input type="radio" name="rb-spending" value="Recent spending decreased.">
+                          <span>Decreasing</span>
+                        </label>
+                        <label>
+                          <input type="radio" name="rb-spending" value="No recent spending was recorded.">
+                          <span>Inactive</span>
+                        </label>
+                      </div>
+                    </fieldset>
+                    <fieldset class="rb-finding">
+                      <legend>Recent gaming patterns</legend>
+                      <div class="rb-options">
+                        <label>
+                          <input type="checkbox" name="rb-pattern" value="Frequent gaming activity was noted." checked>
+                          <span>Frequent activity</span>
+                        </label>
+                        <label>
+                          <input type="checkbox" name="rb-pattern" value="Daily deposits were noted.">
+                          <span>Daily deposits</span>
+                        </label>
+                      </div>
+                    </fieldset>
                   </div>
                 </section>
 
-                <div class="rb-inspector">
-                  <section class="rb-glass rb-check" aria-labelledby="rb-check-title">
-                    <h5 id="rb-check-title">Procedure check</h5>
-                    <p><span aria-hidden="true">✓</span> Findings recorded</p>
-                  </section>
-
-                  <section class="rb-draft" aria-labelledby="rb-draft-title">
-                    <header class="rb-panel-heading">
-                      <h5 id="rb-draft-title">Draft remark</h5>
-                      <p>Needs review</p>
-                    </header>
-                    <p>No prior responsible gaming concerns were selected. Recent spending was in line, and frequent gaming activity was noted.</p>
-                  </section>
-                </div>
+                <section class="rb-glass rb-check" aria-labelledby="rb-check-title">
+                  <h5 id="rb-check-title">Procedure check</h5>
+                  <p><span aria-hidden="true">✓</span> Findings recorded</p>
+                </section>
               </div>
-                <details class="rb-assistant">
-                  <summary>
-                    <span class="rb-assistant-icon" aria-hidden="true">✦</span>
-                    AI assistant
-                  </summary>
-                  <section class="rb-chat" aria-labelledby="rb-chat-title">
-                    <header class="rb-chat-header">
-                      <h5 id="rb-chat-title">Remark assistant</h5>
-                      <p>Sample conversation</p>
-                    </header>
-                    <div class="rb-chat-message rb-chat-question">
-                      <p><strong>Reviewer</strong></p>
-                      <p>What should the draft capture?</p>
-                    </div>
-                    <div class="rb-chat-message rb-chat-reply">
-                      <p><strong>AI assistant</strong></p>
-                      <p>Note that spending is in line and activity is frequent. Confirm both findings before recording the decision.</p>
-                    </div>
-                  </section>
-                </details>
+              <details class="rb-assistant">
+                <summary>
+                  <span class="rb-assistant-icon" aria-hidden="true">✦</span>
+                  AI assistant
+                </summary>
+                <section class="rb-chat" aria-labelledby="rb-chat-title">
+                  <header class="rb-chat-header">
+                    <h5 id="rb-chat-title">Remark assistant</h5>
+                    <p>Sample conversation</p>
+                  </header>
+                  <div class="rb-chat-message rb-chat-question">
+                    <p><strong>Reviewer</strong></p>
+                    <p>What should the final remark capture?</p>
+                  </div>
+                  <div class="rb-chat-message rb-chat-reply">
+                    <p><strong>AI assistant</strong></p>
+                    <p>Summarize the selected findings and confirm they reflect your review before recording the decision.</p>
+                  </div>
+                </section>
+              </details>
             </div>
 
-            <section class="remark-flow" aria-labelledby="remark-flow-title">
-              <h5 id="remark-flow-title">From account review to decision</h5>
-              <ol>
-                <li><strong>Review account</strong><span>Record findings against the applicable procedure.</span></li>
-                <li><strong>Check the review</strong><span>The checker flags missing steps.</span></li>
-                <li><strong>Compose the remark</strong><span>The OpenAI API drafts a note from the findings.</span></li>
-                <li><strong>Record the decision</strong><span>The reviewer confirms the outcome.</span></li>
-              </ol>
-            </section>
+            <div class="rb-final">
+              <label for="rb-final-remark">Final remark</label>
+              <textarea id="rb-final-remark" rows="4" readonly>The account holder is outside the young age group. No prior responsible gaming concerns were selected. Recent spending was in line. Frequent gaming activity was noted.</textarea>
+            </div>
           </div>
         </section>
       </article>
