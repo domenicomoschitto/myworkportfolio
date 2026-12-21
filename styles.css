@@ -268,8 +268,8 @@ footer{gap:20px}footer .footer-name{max-width:160px}
 .product-screenshot{margin:0;min-width:0;background:#15243b;align-self:start;border:1px solid #233653}
 .product-screenshot img{display:block;width:100%;height:auto}
 .product-screenshot figcaption{font:10px/1.6 var(--mono);color:#c7d6ed;padding:13px 17px;border-top:1px solid #334868}
-.project-seo>.product-screenshot{grid-column:2;grid-row:1}
-.project-seo>.split-copy{grid-column:1;grid-row:1}
+.project-seo>.product-screenshot{grid-column:2;grid-row:2}
+.project-seo>.split-copy{grid-column:1;grid-row:2}
 .project-seo .split-copy{padding-top:0}
 .project-seo+.project-featured{padding-top:42px;border-top:1px solid var(--line)}
 .project-loopy .detail-content,.project-seo .detail-content{font-size:14px}
@@ -362,7 +362,13 @@ footer{gap:20px}footer .footer-name{max-width:160px}
 
 /* Remark Builder portfolio preview */
 .remark-project .project-title { margin-bottom: 24px; }
-.remark-project .project-title > p:not(.eyebrow) { max-width: 760px; }
+.project-split > .project-title,
+.additional-project > .project-title { grid-column: 1 / -1; }
+.project-split:has(> .project-title),
+.additional-project:has(> .project-title) { row-gap: 22px; }
+.project-split > .split-copy { padding-top: 0; }
+.project-split > .split-copy > .compact-evidence,
+.additional-project > div > .compact-evidence { margin-top: 0; }
 
 .remark-preview {
   --rb-ink: #102749;
