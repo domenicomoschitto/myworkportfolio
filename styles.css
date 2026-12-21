@@ -335,10 +335,7 @@ footer{gap:20px}footer .footer-name{max-width:160px}
 /* Screenshot previews open the original image in a separate tab. */
 .product-screenshot>a,.additional-project-image>a{display:block;cursor:zoom-in}
 
-/* Promoted pipeline project and the final disclosed Remark Builder. */
-.project-pipeline .split-copy{padding-top:0}
-.more-builds-content>#project-workflow{padding-top:36px;margin-bottom:0}
-.more-builds-content>#project-workflow .workflow-visual{margin-top:0}
+.remark-project { padding-top: 36px; border-top: 1px solid var(--line); }
 
 .background-portrait{display:block;width:160px;max-width:100%;height:auto;margin-top:26px;border:1px solid var(--line);border-radius:3px}
 
