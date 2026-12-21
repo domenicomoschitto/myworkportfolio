@@ -1,0 +1,226 @@
+[
+  {
+    "id": "cv-professional-summary-1",
+    "title": "Professional Summary",
+    "source": "CV",
+    "file": "input/Domenico_Moschitto_CV.md",
+    "text": "Project delivery and operations professional with experience in regulated iGaming, process automation, data analytics and digital transformation. At Betclic, I coordinate operational initiatives, develop internal tools and support the rollout of new workflows across multiple markets. Alongside my corporate role, I build AI-powered applications and automated business solutions, combining practical technical knowledge with stakeholder coordination, training and user adoption."
+  },
+  {
+    "id": "cv-core-competencies-1",
+    "title": "Core Competencies",
+    "source": "CV",
+    "file": "input/Domenico_Moschitto_CV.md",
+    "text": "Project management • Process improvement • AI and workflow automation • Stakeholder management • Cross-functional collaboration • Change management • Product ownership • User adoption • Operational performance monitoring • Data analysis and reporting"
+  },
+  {
+    "id": "cv-safer-gaming-operations-projects-analyst-2023-present-1",
+    "title": "Safer Gaming Operations Projects Analyst | 2023–Present",
+    "source": "CV",
+    "file": "input/Domenico_Moschitto_CV.md",
+    "text": "*Betclic Group | Malta*"
+  },
+  {
+    "id": "cv-safer-gaming-operations-projects-analyst-2023-present-2",
+    "title": "Safer Gaming Operations Projects Analyst | 2023–Present",
+    "source": "Portfolio experience",
+    "file": "index.html",
+    "text": "Build internal tools and streamline workflows across regulated iGaming markets, using AI-assisted development and automation to translate operational needs into practical solutions. Coordinate rollout, documentation, and training to support adoption.\n\n- AI and automation. Create skills, plugins, GPTs and Workspace agents with OpenAI. Connect custom MCPs and program Claude custom agents to automate repetitive operational tasks, with cron scheduling and multiple deployment providers.\n- Project delivery. Coordinate operational projects across regulated iGaming markets, translating business requirements into workflows, internal tools, documentation and training materials.\n- Internal tools development. Developed and rolled out Remark Builder, a web application that standardises operational remarks and streamlines case documentation, using the OpenAI API to add GPT intelligence to the workflow; adapted the solution for multiple markets.\n- Process improvement. Supported Salesforce workflow redesign covering escalation reasons, case lifecycle reporting and knowledge templates; coordinated procedural updates and associated training.\n- Governance tracker. Centralised SOPs, training modules, AI context-engineering knowledge files, the Confluence knowledge base and Salesforce communication templates in one system. When a procedure changes, AI automatically updates Confluence and knowledge files, and flags Salesforce templates requiring manual updates.\n- Performance monitoring. Analyse productivity reports, validate dashboards and use operational feedback to support continuous improvement."
+  },
+  {
+    "id": "cv-project-management-2022-2023-1",
+    "title": "Project Management | 2022–2023",
+    "source": "CV",
+    "file": "input/Domenico_Moschitto_CV.md",
+    "text": "*Maltese-Italian Chamber of Commerce | Malta*"
+  },
+  {
+    "id": "cv-project-management-2022-2023-2",
+    "title": "Project Management | 2022–2023",
+    "source": "Portfolio experience",
+    "file": "index.html",
+    "text": "Coordinated website development, content management, SEO, digital marketing, and communications projects.\n\n- Content management. Deliver websites and digital communications.\n        Website building: WordPress, Squarespace, and Joomla.\n- Design & video: Adobe CC, Canva, iMovie, Shortcut, and Filmora.\n- Copywriting & search: press releases, SEO, and SEM with ChatGPT and Syllabs."
+  },
+  {
+    "id": "cv-mindstack-independent-ai-software-projects-mindstack-cloud-https-mindstack-cloud-1",
+    "title": "Independent AI & software projects",
+    "source": "CV",
+    "file": "input/Domenico_Moschitto_CV.md",
+    "text": "Develop AI-enabled business solutions for SMEs, including websites, applications and automated workflows. Translate business needs into practical software solutions, from requirements and prototyping through implementation."
+  },
+  {
+    "id": "cv-loopgram-ai-social-media-automation-loopgram-app-https-loopgram-app-1",
+    "title": "Loopgram | AI social media automation  •  [loopgram.app](https://loopgram.app)",
+    "source": "CV",
+    "file": "input/Domenico_Moschitto_CV.md",
+    "text": "Built a functional SaaS MVP for AI-assisted social media content generation and scheduling. Work includes generative AI, agentic workflows, API integration, product ownership and automation of image, carousel and video content production."
+  },
+  {
+    "id": "cv-technical-skills-1",
+    "title": "Technical Skills",
+    "source": "CV",
+    "file": "input/Domenico_Moschitto_CV.md",
+    "text": "**AI & automation:** Anthropic Claude, Claude Code, OpenAI, Gemini, Antigravity, Cursor, AI agents, API integration and generative AI workflows."
+  },
+  {
+    "id": "cv-technical-skills-2",
+    "title": "Technical Skills",
+    "source": "CV",
+    "file": "input/Domenico_Moschitto_CV.md",
+    "text": "**Project delivery & CRM:** Jira, Confluence, Microsoft Loop, Notion, Salesforce."
+  },
+  {
+    "id": "cv-technical-skills-3",
+    "title": "Technical Skills",
+    "source": "CV",
+    "file": "input/Domenico_Moschitto_CV.md",
+    "text": "**Data & reporting:** Python, SQL, Power BI, Tableau, Omni, Excel."
+  },
+  {
+    "id": "cv-technical-skills-4",
+    "title": "Technical Skills",
+    "source": "CV",
+    "file": "input/Domenico_Moschitto_CV.md",
+    "text": "**Software development:** HTML5, Node.js, React, TypeScript, GitHub, Figma."
+  },
+  {
+    "id": "cv-technical-skills-5",
+    "title": "Technical Skills",
+    "source": "CV",
+    "file": "input/Domenico_Moschitto_CV.md",
+    "text": "**Training & communications:** iSpring, PowerPoint, WordPress, digital content development."
+  },
+  {
+    "id": "cv-education-1",
+    "title": "Education",
+    "source": "CV",
+    "file": "input/Domenico_Moschitto_CV.md",
+    "text": "**2026 |** Data Analysis Master programme, Boolean Milano"
+  },
+  {
+    "id": "cv-education-2",
+    "title": "Education",
+    "source": "CV",
+    "file": "input/Domenico_Moschitto_CV.md",
+    "text": "**2023 |** Master’s in International Studies, China and Global Studies programme, University of Turin"
+  },
+  {
+    "id": "cv-certifications-professional-development-1",
+    "title": "Certifications & Professional Development",
+    "source": "CV",
+    "file": "input/Domenico_Moschitto_CV.md",
+    "text": "**2026 |** Claude certification, Anthropic Academy"
+  },
+  {
+    "id": "cv-certifications-professional-development-2",
+    "title": "Certifications & Professional Development",
+    "source": "CV",
+    "file": "input/Domenico_Moschitto_CV.md",
+    "text": "**Professional training |** Advanced Excel and Advanced PowerPoint (PwC); Present Like a Pro and Train the Trainer (Made You)."
+  },
+  {
+    "id": "cv-international-experience-1",
+    "title": "International Experience",
+    "source": "CV",
+    "file": "input/Domenico_Moschitto_CV.md",
+    "text": "**2018 | Tokyo, Japan:** Six-month Japanese language programme, Akamonkai Japanese Language School."
+  },
+  {
+    "id": "cv-international-experience-2",
+    "title": "International Experience",
+    "source": "CV",
+    "file": "input/Domenico_Moschitto_CV.md",
+    "text": "**2017 | Nanning, China:** Six-month advanced Chinese language programme at Guangxi University for Nationalities; teaching at the Italian Language Institute of Guangxi and English teaching to children aged 4 to 12."
+  },
+  {
+    "id": "cv-languages-1",
+    "title": "Languages",
+    "source": "CV",
+    "file": "input/Domenico_Moschitto_CV.md",
+    "text": "Italian: Native | English: C1+ (IELTS 7.5, 2021) | Portuguese: B2 | Spanish: B1"
+  },
+  {
+    "id": "cv-languages-2",
+    "title": "Languages",
+    "source": "CV",
+    "file": "input/Domenico_Moschitto_CV.md",
+    "text": "Mandarin Chinese: B2+ (HSK 5, HSKK Intermediate, 2017)"
+  },
+  {
+    "id": "projects-loopy-1",
+    "title": "Loopy",
+    "source": "Automation project recap",
+    "file": "input/Automations recap.md",
+    "text": "**Loopy — AI-powered social media automation SaaS**"
+  },
+  {
+    "id": "projects-loopy-2",
+    "title": "Loopy",
+    "source": "Automation project recap",
+    "file": "input/Automations recap.md",
+    "text": "Built a multi-tenant platform that turns business websites and brand assets into content plans, branded carousels and Reels, with scheduling and owner-approved publishing to Instagram and Facebook."
+  },
+  {
+    "id": "projects-loopy-3",
+    "title": "Loopy",
+    "source": "Automation project recap",
+    "file": "input/Automations recap.md",
+    "text": "Implemented a TypeScript monorepo with React Native/Expo for web, iOS and Android, Next.js for the public website and server APIs, and Node.js background workers. Used Supabase/PostgreSQL for authentication, tenant isolation through row-level security, private media storage and database-backed job processing. Integrated Claude for content planning and a conversational assistant, Playwright/Sharp for image rendering, FFmpeg for video composition, and Meta OAuth/Graph APIs for publishing. Deployed web services to Cloudflare Workers and background processing to Fly.io."
+  },
+  {
+    "id": "projects-ai-voice-receptionist-1",
+    "title": "AI Voice Receptionist",
+    "source": "Automation project recap",
+    "file": "input/Automations recap.md",
+    "text": "Built AI Voice Receptionist 360°, a multi-business AI receptionist for restaurants and barbershops. Integrated Vapi voice agents with authenticated webhooks and a channel-independent TypeScript booking engine supporting availability checks, reservation and appointment creation, rescheduling, cancellation, and approval workflows."
+  },
+  {
+    "id": "projects-ai-voice-receptionist-2",
+    "title": "AI Voice Receptionist",
+    "source": "Automation project recap",
+    "file": "input/Automations recap.md",
+    "text": "Developed a Next.js/React owner dashboard with business switching, call transcripts, tool execution history, scheduling, knowledge-base management, and settings. Deployed the dashboard and backend as separate Cloudflare Workers, using Cloudflare D1, OpenNext, Zod validation, role-based tenant access, secure sessions, and Google Calendar synchronization for restaurant reservations. Added concurrency controls and idempotency to prevent duplicate or conflicting bookings, with 136 automated tests plus browser and deployed integration checks."
+  },
+  {
+    "id": "projects-ai-voice-receptionist-3",
+    "title": "AI Voice Receptionist",
+    "source": "Automation project recap",
+    "file": "input/Automations recap.md",
+    "text": "Stack: TypeScript, Next.js, React, Cloudflare Workers, D1/SQLite, OpenNext, Vapi, Google Calendar API, Zod, Vitest, Playwright."
+  },
+  {
+    "id": "projects-seo-content-engine-1",
+    "title": "SEO & GEO Engine",
+    "source": "Portfolio project",
+    "file": "index.html",
+    "text": "Built an independent content operations tool with Next.js, React, TypeScript, and Cloudflare Workers with SQLite-backed Durable Objects. The engine compares Google Search Console data with the website inventory to identify opportunities. It uses Claude to assist with briefs and drafts, requires human approval of the current revision, and verifies published content on the live page. A separate GEO visibility workflow records Claude API answers and citations for saved questions."
+  },
+  {
+    "id": "projects-clients-hunter-1",
+    "title": "Clients Hunter",
+    "source": "Automation project recap",
+    "file": "input/Automations recap.md",
+    "text": "Built a private web application for discovering businesses by location and industry, enriching contact details, evaluating product fit, and managing outreach. Developed with **React 19, JavaScript, Vite, Tailwind CSS, and Leaflet**, backed by **Cloudflare Workers, D1/SQLite, and durable Workflows**, with a local Node.js runtime. Integrated **OpenStreetMap, Google Places, Gemini AI, and Gmail/Outlook OAuth** for business discovery, evidence-backed research, personalized email drafting, inbox synchronization, and background campaigns. Implemented persistent job recovery, concurrency controls, idempotent email sending, and revision-protected draft storage."
+  },
+  {
+    "id": "projects-findesk-1",
+    "title": "FinDesk",
+    "source": "Automation project recap",
+    "file": "input/Automations recap.md",
+    "text": "**FinDesk — AI-Assisted Investment Dashboard**"
+  },
+  {
+    "id": "projects-findesk-2",
+    "title": "FinDesk",
+    "source": "Automation project recap",
+    "file": "input/Automations recap.md",
+    "text": "Built a full-stack financial dashboard using TypeScript, React, Tailwind CSS, and Vinext (Next.js-compatible), deployed on Cloudflare Workers with D1/SQLite and Drizzle ORM. Implemented portfolio tracking, CSV transaction imports, market-data integrations with Revolut X and Twelve Data, FIFO/weighted-average cost-basis accounting, risk-based position sizing, scenario analysis, and a persistent investment journal. Integrated Anthropic for contextual financial commentary with validated structured outputs and evidence citations. Added private authentication, protected APIs, fixed-point financial arithmetic, and automated financial and authentication regression tests."
+  },
+  {
+    "id": "projects-data-pipeline-reporting-1",
+    "title": "Data Pipeline Reporting",
+    "source": "Automation project recap",
+    "file": "input/Automations recap.md",
+    "text": "Built a Full Data Pipeline, a full-stack document intake and cash-reporting application using JavaScript/Node.js, Cloudflare Workers, D1 (SQLite), R2 object storage, Queues, and Cloudflare Access. Implemented browser-based folder uploads, content-hash deduplication, private original-file retention, human review with audit trails, and explicit payment confirmation feeding a transaction ledger and weekly reports. Added paginated storage, checksum-verified backups and restore tooling, plus activation-gated Anthropic document extraction and Resend email delivery with durable duplicate-attempt safeguards. Deployed the application and validated it with 118 passing Node.js tests and browser workflow checks; AI extraction and scheduled delivery remained disabled pending production setup."
+  }
+]

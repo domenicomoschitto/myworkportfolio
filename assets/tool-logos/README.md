@@ -10,3 +10,5 @@ Brand marks belong to their respective owners. Logos illustrate tools listed in 
 Company logos were supplied by the user: ../betclic-logo-square.jpg and ../Logo_MICC.jpeg.
 
 Excel and Power BI marks use Simple Icons v11.0.0 from https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/. The Omni wordmark is sourced from the official https://omni.co/ website and stored locally. Figma, Omni, Excel, and Power BI appear in both the general and Betclic streams.
+
+Certification logos reuse the Anthropic and Excel assets. The Claude mark is from https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/claude.svg; PowerPoint is from Simple Icons v11.0.0. The Made You logo (../made-you-logo.png) was supplied by the user.
