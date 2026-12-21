@@ -7,8 +7,8 @@
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <meta name="theme-color" content="#fafbfc">
   <title>Domenico Moschitto — AI &amp; Automation</title>
-  <link rel="stylesheet" href="styles.css?v=portfolio-13">
-  <script src="script.js?v=portfolio-4" defer></script>
+  <link rel="stylesheet" href="styles.css?v=portfolio-14">
+  <script src="script.js?v=portfolio-5" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -73,58 +73,19 @@
         <section class="remark-flow" aria-labelledby="remark-flow-title">
           <h4 id="remark-flow-title">From account review to decision</h4>
           <ol>
-            <li aria-current="step"><strong>Review account</strong><span>Record findings against the applicable procedure.</span></li>
+            <li><strong>Review account</strong><span>Record findings against the applicable procedure.</span></li>
             <li><strong>Check the review</strong><span>The automated checker flags missing steps.</span></li>
             <li><strong>Compose the remark</strong><span>The OpenAI API drafts a note from the findings.</span></li>
             <li><strong>Record the decision</strong><span>The reviewer checks the draft and confirms the outcome.</span></li>
           </ol>
         </section>
 
-        <section class="remark-demo" aria-labelledby="remark-demo-title">
-          <header>
-            <div><p class="eyebrow">INTERACTIVE MOCKUP</p><h4 id="remark-demo-title">Account review dashboard</h4></div>
-            <p class="remark-case">CASE DEMO-1042</p>
-          </header>
-          <p>Try a fictional review. The checker and composer run locally with sample rules and text.</p>
-          <noscript><p>Enable JavaScript to try the dashboard.</p></noscript>
-          <form class="remark-demo-grid">
-            <div class="remark-findings">
-              <fieldset disabled>
-                <legend>Account activity</legend>
-                <label><input type="checkbox" name="activity" value="Activity history reviewed"><span>Activity history reviewed</span></label>
-                <label><input type="checkbox" name="activity" value="Change in activity noted"><span>Change in activity noted</span></label>
-                <label><input type="checkbox" name="activity" value="Additional context noted"><span>Additional context noted</span></label>
-              </fieldset>
-              <fieldset disabled>
-                <legend>Account history</legend>
-                <label><input type="checkbox" name="history" value="Previous notes reviewed"><span>Previous notes reviewed</span></label>
-                <label><input type="checkbox" name="history" value="Prior contact found"><span>Prior contact found</span></label>
-                <label><input type="checkbox" name="history" value="Prior action found"><span>Prior action found</span></label>
-              </fieldset>
-              <fieldset disabled>
-                <legend>Procedure</legend>
-                <label><input type="checkbox" name="procedure" value="Applicable procedure reviewed"><span>Applicable procedure reviewed</span></label>
-                <label><input type="checkbox" name="procedure" value="Supporting context checked"><span>Supporting context checked</span></label>
-              </fieldset>
-              <button type="button" class="remark-action" data-remark-check disabled>Check review</button>
-              <p class="remark-status" data-remark-check-status role="status">Select the findings that apply, then run the checker.</p>
-            </div>
-            <div class="remark-output">
-              <h5>Remark composer</h5>
-              <button type="button" class="remark-action" data-remark-compose disabled>Compose sample remark</button>
-              <p class="remark-draft" data-remark-draft aria-live="polite">The draft appears after the review check passes.</p>
-              <label for="remark-decision">Reviewer decision</label>
-              <select id="remark-decision" disabled>
-                <option value="">Select an outcome</option>
-                <option>Review complete</option>
-                <option>Follow-up needed</option>
-                <option>Refer for further review</option>
-              </select>
-              <button type="submit" class="remark-action" disabled>Record sample decision</button>
-              <p class="remark-status" data-remark-decision-status role="status"></p>
-            </div>
-          </form>
-        </section>
+        <figure class="product-screenshot remark-preview">
+          <a href="assets/remark-builder-mockup.png" aria-label="Enlarge the fictional Remark Builder mockup">
+            <img src="assets/remark-builder-mockup.png" alt="Fictional service handover dashboard with selectable findings, a review check, and a draft note." loading="lazy">
+          </a>
+          <figcaption>AI-generated mockup · fictional service handover example · Click to enlarge</figcaption>
+        </figure>
       </article>
 <details class="more-builds" id="more-builds"><summary><span>See more automations and products built</span><span class="more-count">4 more projects</span><span class="detail-toggle" aria-hidden="true">+</span></summary><div class="more-builds-content"><article class="additional-project" id="project-pipeline" aria-labelledby="pipeline-title"><figure class="additional-project-image"><a href="assets/data-pipeline-preview.png" aria-label="Open the Data Pipeline and Reporting screenshot in an enlarged view"><img src="assets/data-pipeline-preview.png" alt="Data Pipeline and Reporting dashboard showing documents, review status, and cash reporting." loading="lazy"></a><figcaption>Dashboard preview · Click to enlarge</figcaption></figure><div><p class="eyebrow">DOCUMENTS &amp; OPERATIONS</p><h3 id="pipeline-title">Data Pipeline and Reporting</h3><p class="additional-summary">A document-intake and cash-reporting application, connecting browser folder uploads with human review, explicit payment confirmation, a transaction ledger, and weekly reports.</p><dl class="compact-evidence"><div><dt>System</dt><dd>Content-hash deduplication, private original-file storage, review audit trails, paginated storage, and checksum-verified backup and restore tooling.</dd></div><div><dt>Validation</dt><dd>Deployed and validated with 118 passing Node.js tests and browser workflow checks.</dd></div><div><dt>Status</dt><dd>Anthropic document extraction and scheduled Resend email delivery remain disabled pending production setup.</dd></div></dl><p class="project-stack">JavaScript / Node.js · Cloudflare Workers · D1 / SQLite · R2 · Queues · Cloudflare Access · Anthropic · Resend</p></div></article><article class="additional-project" id="project-voice" aria-labelledby="voice-title"><figure class="additional-project-image"><a href="assets/ai-voice-receptionist.jpg" aria-label="Open the AI Voice Receptionist 360° screenshot in an enlarged view"><img src="assets/ai-voice-receptionist.jpg" alt="AI Voice Receptionist 360° application interface preview." loading="lazy"></a><figcaption>Application interface preview · Click to enlarge</figcaption></figure><div><p class="eyebrow">VOICE AI &amp; BOOKING</p><h3 id="voice-title">AI Voice Receptionist 360°</h3><p class="additional-summary">A multi-business AI receptionist for restaurants and barbershops. Vapi voice agents connect to a TypeScript booking engine for availability, reservations, appointments, rescheduling, cancellation, and approvals.</p><dl class="compact-evidence"><div><dt>System</dt><dd>Next.js / React owner dashboard for call transcripts, tool execution history, scheduling, knowledge, and business settings.</dd></div><div><dt>Reliability</dt><dd>Authenticated webhooks, role-based tenant access, Zod validation, concurrency controls, and idempotency to prevent conflicting or duplicate bookings.</dd></div><div><dt>Validation</dt><dd>136 automated tests, plus browser and deployed integration checks.</dd></div></dl><p class="project-stack">TypeScript · Next.js · React · Vapi · Cloudflare Workers · D1 / SQLite · OpenNext · Google Calendar API · Vitest · Playwright</p></div></article><article class="additional-project" id="project-clients" aria-labelledby="clients-title"><figure class="additional-project-image"><a href="assets/clients-hunter.jpg" aria-label="Open the Clients Hunter screenshot in an enlarged view"><img src="assets/clients-hunter.jpg" alt="Clients Hunter application interface preview." loading="lazy"></a><figcaption>Application interface preview · Click to enlarge</figcaption></figure><div><p class="eyebrow">BUSINESS DISCOVERY &amp; OUTREACH</p><h3 id="clients-title">Clients Hunter</h3><p class="additional-summary">A private web application for discovering businesses by location and industry, enriching contacts, evaluating product fit, and managing outreach.</p><dl class="compact-evidence"><div><dt>System</dt><dd>OpenStreetMap and Google Places for discovery; Gemini for evidence-backed research and personalised email drafting; Gmail / Outlook OAuth for inbox synchronisation.</dd></div><div><dt>Reliability</dt><dd>Persistent job recovery, concurrency controls, idempotent sending, and revision-protected draft storage.</dd></div></dl><p class="project-stack">React 19 · JavaScript · Vite · Tailwind CSS · Leaflet · Cloudflare Workers · D1 / SQLite · Workflows · Node.js</p></div></article><article class="additional-project" id="project-findesk" aria-labelledby="findesk-title"><figure class="additional-project-image"><a href="assets/findesk.png" aria-label="Open the FinDesk screenshot in an enlarged view"><img src="assets/findesk.png" alt="FinDesk application interface preview." loading="lazy"></a><figcaption>Application interface preview · Click to enlarge</figcaption></figure><div><p class="eyebrow">AI-ASSISTED FINANCIAL DASHBOARD</p><h3 id="findesk-title">FinDesk</h3><p class="additional-summary">A full-stack investment dashboard with portfolio tracking, CSV transaction imports, market data, cost-basis accounting, position sizing, scenario analysis, and a persistent investment journal.</p><dl class="compact-evidence"><div><dt>System</dt><dd>Revolut X and Twelve Data integrations, FIFO / weighted-average accounting, and Anthropic commentary with validated structured outputs and evidence citations.</dd></div><div><dt>Reliability</dt><dd>Private authentication, protected APIs, fixed-point financial arithmetic, and financial and authentication regression tests.</dd></div><div><dt>Deployment</dt><dd>Cloudflare Workers with D1 / SQLite and Drizzle ORM.</dd></div></dl><p class="project-stack">TypeScript · React · Tailwind CSS · Vinext · Cloudflare Workers · D1 / SQLite · Drizzle ORM · Anthropic</p></div></article></div></details>
     </section>
